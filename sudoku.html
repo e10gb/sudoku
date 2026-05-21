@@ -1,0 +1,56 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sudoku</title>
+    <link rel="stylesheet" href="sudoku.css" />
+    <script src="board.jsx" defer></script>
+    <script src="sudoku.jsx" defer></script>
+  </head>
+
+  <body>
+    <div>
+    <h1 style="margin-top: 20px;">Sudoku</h1>
+    <select name="mode" id="mode">
+      <option value="" selected disabled>Difficulty:</option>
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+    <select name="hints" id="hints">
+      <option value="" selected disabled>Hints:</option>
+      <option value="hint">Random Hint</option>
+      <option value="check">Check Board</option>
+      <option value="solve-number">Solve Square</option>
+      <option value="solve">Solve Game</option>
+    </select>
+    <select name="Settings" id="settings">
+      <option value="" selected disabled>Settings:</option>
+      <option value="auto-candidates">Auto Candidates</option>
+      <option value="clear-candidates">Clear Candidates</option>
+      <option value="new-game">New Game</option>
+      <option value="reset">Reset</option>
+    </select>
+    <select name="'Theme" id="theme">
+      <option value="" selected disabled>Theme:</option>
+      <option value="theme-default">Light</option>
+      <option value="theme-dark">Dark</option>
+      <option value="theme-pastels">Pastels</option>
+      <option value="theme-pink">Pink</option>
+    </select>
+    </div>
+    <br>
+    <div id="board"></div>
+    <div id="square"> 
+      <div id="notes-toggle">Notes</div>
+    </div>
+    <div id ="digits"></div>
+    <div id="win-overlay" class="hidden" aria-hidden="true">
+      <div class="win-content">
+        <div id="win-message" class="win-message"></div>
+        <img id="star-gif" src="star_animation.gif" alt="You win!" />
+        <button id="close">New Game?</button>
+      </div>
+    </div>
+  </body>
+</html>
